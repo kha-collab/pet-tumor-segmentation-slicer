@@ -1,0 +1,44 @@
+# Local imaging data and scene bundles must not enter repository history.
+local_data/
+local_outputs/
+data/
+Recorded_Run/
+Record_Run/
+*.dcm
+*.dicom
+*.mrb
+*.mrml
+*.nrrd
+*.nhdr
+*.nii
+*.nii.gz
+*.mha
+*.mhd
+*.raw
+*.vtk
+*.vtp
+*.stl
+*.zip
+*.mp4
+*.mov
+*.docx
+*.pptx
+*.pdf
+# Only the reviewed summary is tracked; exported statistics stay local.
+*.csv
+!results/practice_summary.csv
+# Screenshots can contain scan data or personal metadata.
+*.png
+*.jpg
+*.jpeg
+*.heic
+# Environment and credentials
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+venv/
